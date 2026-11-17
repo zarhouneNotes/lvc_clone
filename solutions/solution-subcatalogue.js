@@ -22,7 +22,8 @@
         ],
         '41-isolations-and-toitures.html': [
             ['54-isolations.html', 'Isolations', 'Des matériaux isolants pour améliorer le confort et les performances de vos bâtiments.'],
-            ['42-etancheite.html', 'Étanchéité', 'Des membranes et systèmes d’étanchéité pour protéger durablement toitures et ouvrages.']
+            ['42-etancheite.html', 'Étanchéité', 'Des membranes et systèmes d’étanchéité pour protéger durablement toitures et ouvrages.'],
+            ['47-bruit-d-impact.html', 'Bruit d’impact', 'Des solutions pour limiter les bruits d’impact et améliorer le confort acoustique des sols.']
         ],
         '2-cloisons-et-contre-cloisons.html': [
             ['11-plaques.html', 'Plaques', 'Des plaques conçues pour réaliser des cloisons adaptées aux contraintes de vos projets.'],
@@ -43,13 +44,13 @@
         '6-revetements-de-sols-souples.html': [
             ['46-moquette.html', 'Moquette', 'Des moquettes confortables et résistantes pour aménager vos espaces professionnels.'],
             ['60-pvc-et-vinyle.html', 'PVC et vinyle', 'Des revêtements en PVC et vinyle faciles à entretenir, disponibles en finitions variées.'],
-            ['47-bruit-d-impact.html', 'Bruit d’impact', 'Des solutions pour limiter les bruits d’impact et améliorer le confort acoustique des sols.'],
             ['48-autonivelant.html', 'Autonivelant', 'Des produits autonivelants pour préparer des supports réguliers avant la pose du revêtement.']
         ],
         '61-traitement-de-murs-et-sols.html': [
             ['63-primaire-d-adherence.html', 'Primaire d’adhérence', 'Des primaires qui préparent les supports et renforcent l’adhérence des finitions.'],
             ['64-anti-humidite.html', 'Anti-humidité', 'Des traitements conçus pour protéger vos murs et sols contre les problèmes d’humidité.'],
-            ['65-rebouchage-et-lissage.html', 'Rebouchage et lissage', 'Des enduits pour reboucher, lisser et préparer vos surfaces avant finition.']
+            ['65-rebouchage-et-lissage.html', 'Rebouchage et lissage', 'Des enduits pour reboucher, lisser et préparer vos surfaces avant finition.'],
+            ['48-autonivelant.html', 'Autonivelant', 'Des produits autonivelants pour préparer des supports réguliers avant la pose du revêtement.']
         ],
         '78-revetement-acoustique-decoratif.html': [
             ['80-panneau-en-bois.html', 'Panneau en bois', 'Des panneaux décoratifs en bois pour habiller vos espaces et améliorer leur acoustique.'],
