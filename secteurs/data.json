@@ -1,0 +1,179 @@
+[
+  {
+    "secteur": "Bureaux & bâtiments tertiaires",
+    "slug": "bureaux-batiments-tertiaires",
+    "resume": "Des espaces de travail confortables, modulables et conçus pour les usages d’aujourd’hui.",
+    "image": "../storage/projects/October2021/2KdoafN3tu7y6eONsNBb-cropped.jpg",
+    "image_alt": "Immeuble de bureaux contemporain",
+    "solutions": [
+      { "solution": "Cloisonnement intérieur", "produits": "Cloisons en plaques de plâtre BA13, cloisons à double ossature et systèmes acoustiques.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Doublage des murs", "produits": "Doublages thermiques et acoustiques avec isolants adaptés.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/doublage-des-murs.jpeg", "image_alt": "Doublage des murs avec isolant et plaques de platre" },
+      { "solution": "Faux plafonds", "produits": "Plafonds continus, dalles minérales et plafonds métalliques.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Isolation", "produits": "Laine de roche, laine de verre et panneaux isolants.", "lien": "../solutions/44-isolation.html", "image": "../storage/products/September2021/CQN8pVmzX5OipaT9ajMN.png", "image_alt": "Rouleau de laine minerale pour isolation" },
+      { "solution": "Faux plancher technique", "produits": "Dalles amovibles, vérins réglables et structures porteuses.", "lien": "../solutions/5-faux-planchers.html", "image": "../storage/products/July2021/l3LYZwL47UhXTzycsru3.jpg", "image_alt": "Plancher technique sureleve avec panneaux modulaires" },
+      { "solution": "Protection incendie", "produits": "Cloisons, portes coupe-feu et solutions de calfeutrement adaptées.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Traitement des surfaces", "produits": "Revêtements de sols et produits de protection des murs et sols.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" }
+    ],
+    "clients_cibles": "Entreprises générales, promoteurs, architectes et aménageurs de bureaux."
+  },
+  {
+    "secteur": "Hôtels & hôtellerie",
+    "slug": "hotels-hotellerie",
+    "resume": "Des solutions pensées pour le confort, l’esthétique et la durabilité des espaces hôteliers.",
+    "image": "../storage/projects/October2021/lQtYzDlj4aYk3saMrTyV-cropped.webp",
+    "image_alt": "Entrée d’un hôtel contemporain",
+    "solutions": [
+      { "solution": "Confort acoustique", "produits": "Cloisons acoustiques, laine minérale et panneaux absorbants.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Décoration intérieure", "produits": "Faux plafonds décoratifs, corniches et habillages.", "lien": "../solutions/78-revetement-acoustique-decoratif.html", "image": "../storage/products/November2021/tpf8cwfNLztYbMZDQSPQ.jpg", "image_alt": "Panneau acoustique decoratif a lames de bois" },
+      { "solution": "Cloisonnement", "produits": "Cloisons en plaques de plâtre, y compris solutions hydrofuges pour locaux adaptés.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Isolation thermique", "produits": "Laine de roche, laine de verre et panneaux isolants.", "lien": "../solutions/44-isolation.html", "image": "../storage/products/September2021/CQN8pVmzX5OipaT9ajMN.png", "image_alt": "Rouleau de laine minerale pour isolation" },
+      { "solution": "Faux plafonds", "produits": "Plafonds continus et modulaires.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Étanchéité", "produits": "Membranes d’étanchéité et systèmes liquides adaptés aux supports.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Revêtements", "produits": "Sols souples et revêtements muraux.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Protection incendie", "produits": "Portes et systèmes de compartimentage coupe-feu.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" }
+    ],
+    "clients_cibles": "Chaînes hôtelières, promoteurs touristiques, architectes et entreprises d’aménagement."
+  },
+  {
+    "secteur": "Centres commerciaux & retail",
+    "slug": "centres-commerciaux-retail",
+    "resume": "Des aménagements polyvalents qui accompagnent les flux, les enseignes et les espaces de vente.",
+    "image": "../storage/projects/October2021/wxiixicRd95d1i6X8Mm8-cropped.jpg",
+    "image_alt": "Centre commercial contemporain",
+    "solutions": [
+      { "solution": "Cloisons commerciales", "produits": "Cloisons en plaques de plâtre et cloisons renforcées selon les usages.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Faux plafonds", "produits": "Dalles minérales, plafonds métalliques et plafonds continus.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Isolation acoustique", "produits": "Laine minérale et panneaux acoustiques.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Faux planchers", "produits": "Planchers techniques pour le passage et l’accès aux réseaux.", "lien": "../solutions/5-faux-planchers.html", "image": "../storage/products/July2021/l3LYZwL47UhXTzycsru3.jpg", "image_alt": "Plancher technique sureleve avec panneaux modulaires" },
+      { "solution": "Protection incendie", "produits": "Portes, cloisons et systèmes de calfeutrement coupe-feu.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Revêtements de sol", "produits": "Sols PVC, sols souples et revêtements techniques.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Protection des surfaces", "produits": "Résines et produits de traitement des supports.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" },
+      { "solution": "Étanchéité", "produits": "Membranes et produits d’étanchéité.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" }
+    ],
+    "clients_cibles": "Promoteurs commerciaux, gestionnaires de centres commerciaux, enseignes et entreprises de travaux."
+  },
+  {
+    "secteur": "Bâtiments industriels & entrepôts",
+    "slug": "batiments-industriels-entrepots",
+    "resume": "Des systèmes techniques adaptés aux contraintes des sites industriels et logistiques.",
+    "image": "../storage/projects/October2021/20Ka4CbIwrFFD9gzXPGT-cropped.jpg",
+    "image_alt": "Bâtiment industriel et entrepôt",
+    "solutions": [
+      { "solution": "Isolation thermique", "produits": "Panneaux isolants, laine de roche et laine de verre.", "lien": "../solutions/44-isolation.html", "image": "../storage/products/September2021/CQN8pVmzX5OipaT9ajMN.png", "image_alt": "Rouleau de laine minerale pour isolation" },
+      { "solution": "Isolation acoustique", "produits": "Laine minérale et cloisons acoustiques.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Protection incendie", "produits": "Cloisons, portes et protections coupe-feu selon les exigences du site.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Étanchéité", "produits": "Membranes bitumineuses, géotextiles et systèmes complémentaires.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Faux plafonds", "produits": "Plafonds techniques et solutions adaptées aux environnements industriels.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Cloisonnement", "produits": "Cloisons techniques et séparatives.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Traitement des sols", "produits": "Résines époxy et produits de protection des bétons.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" },
+      { "solution": "Projection des mortiers", "produits": "Machines de projection, accessoires et pièces de rechange.", "lien": "../solutions/8-projection-de-mortiers.html", "image": "../storage/products/June2024/YP8BJHcZJBWpidc9Ja3C.png", "image_alt": "Machine de projection de mortier" },
+      { "solution": "Protection des structures", "produits": "Systèmes de protection incendie adaptés aux éléments concernés.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" }
+    ],
+    "clients_cibles": "Industriels, logisticiens, promoteurs de plateformes logistiques et entreprises générales."
+  },
+  {
+    "secteur": "Résidentiel & logements",
+    "slug": "residentiel-logements",
+    "resume": "Des solutions pour améliorer le confort et les finitions, du gros œuvre aux espaces de vie.",
+    "image": "../assets_frontend/imgs/lvc-home-hero.png",
+    "image_alt": "Bâtiment résidentiel contemporain",
+    "solutions": [
+      { "solution": "Cloisons intérieures", "produits": "Plaques de plâtre standard, hydrofuges ou autres variantes adaptées à l’usage.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Doublage", "produits": "Doublage thermique et acoustique.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/doublage-des-murs.jpeg", "image_alt": "Doublage des murs avec isolant et plaques de platre" },
+      { "solution": "Faux plafonds", "produits": "Plafonds continus et plafonds décoratifs.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Isolation", "produits": "Laine de verre, laine de roche et panneaux isolants.", "lien": "../solutions/44-isolation.html", "image": "../storage/products/September2021/CQN8pVmzX5OipaT9ajMN.png", "image_alt": "Rouleau de laine minerale pour isolation" },
+      { "solution": "Étanchéité", "produits": "Systèmes pour terrasses, toitures et pièces humides.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Revêtements", "produits": "Sols PVC, sols souples et revêtements muraux.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Traitement des murs", "produits": "Enduits, accessoires et produits de finition.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" },
+      { "solution": "Accessoires", "produits": "Rails, montants, suspentes, vis, bandes et accessoires de pose.", "lien": "../solutions/13-accessoires.html", "image": "../storage/products/August2021/HJFcO6y1TVEHTWlNK5Xc.jpg", "image_alt": "Suspente metallique pour ossature de plafond" }
+    ],
+    "clients_cibles": "Promoteurs immobiliers, entreprises de construction, architectes et artisans plaquistes."
+  },
+  {
+    "secteur": "Santé & hôpitaux",
+    "slug": "sante-hopitaux",
+    "resume": "Des systèmes adaptés aux exigences fonctionnelles et aux différents espaces de santé.",
+    "image": "../storage/projects/October2021/3mLmTKcoutAZied6dgeZ-cropped.jpg",
+    "image_alt": "Entrée d’un établissement de santé",
+    "solutions": [
+      { "solution": "Cloisons techniques", "produits": "Cloisons renforcées et systèmes coupe-feu selon les prescriptions du projet.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-coupe-feu.jpeg", "image_alt": "Cloison coupe-feu avec plaques et isolant" },
+      { "solution": "Cloisons pour locaux humides", "produits": "Plaques et systèmes adaptés aux conditions d’exposition.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-hydrofuge.jpeg", "image_alt": "Cloison hydrofuge adaptee aux locaux humides" },
+      { "solution": "Faux plafonds", "produits": "Dalles métalliques et plafonds répondant aux exigences spécifiques des locaux.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Isolation acoustique", "produits": "Laine minérale et systèmes de cloisons acoustiques.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Protection incendie", "produits": "Portes, cloisons et solutions de compartimentage.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Faux planchers", "produits": "Planchers techniques pour les locaux qui le nécessitent.", "lien": "../solutions/5-faux-planchers.html", "image": "../storage/products/July2021/l3LYZwL47UhXTzycsru3.jpg", "image_alt": "Plancher technique sureleve avec panneaux modulaires" },
+      { "solution": "Revêtements", "produits": "Sols souples adaptés aux locaux médicaux, selon les exigences d’hygiène.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Étanchéité", "produits": "Systèmes adaptés aux locaux humides.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" }
+    ],
+    "clients_cibles": "Ministères, hôpitaux, cliniques, bureaux d’études et entreprises spécialisées."
+  },
+  {
+    "secteur": "Éducation & enseignement",
+    "slug": "education-enseignement",
+    "resume": "Des espaces d’apprentissage agréables, avec une attention portée à l’acoustique et au confort.",
+    "image": "../storage/projects/October2021/ILlD387Wrs0oJ7Yf867A-cropped.jpeg",
+    "image_alt": "Établissement d’enseignement contemporain",
+    "solutions": [
+      { "solution": "Isolation acoustique", "produits": "Laine de roche, laine de verre et panneaux absorbants.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Cloisons", "produits": "Cloisons en plaques de plâtre et cloisons acoustiques.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Faux plafonds", "produits": "Dalles minérales et plafonds acoustiques.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Traitement acoustique", "produits": "Panneaux muraux absorbants et solutions de correction acoustique.", "lien": "../solutions/78-revetement-acoustique-decoratif.html", "image": "../storage/products/November2021/tpf8cwfNLztYbMZDQSPQ.jpg", "image_alt": "Panneau acoustique decoratif a lames de bois" },
+      { "solution": "Protection incendie", "produits": "Portes et cloisons coupe-feu selon le projet.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Revêtements de sol", "produits": "PVC et sols souples.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Doublage", "produits": "Solutions d’isolation thermique et acoustique.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/doublage-des-murs.jpeg", "image_alt": "Doublage des murs avec isolant et plaques de platre" }
+    ],
+    "clients_cibles": "Écoles, universités, établissements privés et administrations."
+  },
+  {
+    "secteur": "Équipements sportifs & loisirs",
+    "slug": "equipements-sportifs-loisirs",
+    "resume": "Des systèmes techniques pour accompagner les usages variés des espaces sportifs et de loisirs.",
+    "image": "../storage/projects/October2021/dsOluDpO3P7bZXj2BmMd-cropped.jpeg",
+    "image_alt": "Équipement de loisirs contemporain",
+    "solutions": [
+      { "solution": "Isolation acoustique", "produits": "Panneaux absorbants et laine minérale.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Faux plafonds", "produits": "Plafonds techniques et métalliques adaptés à l’environnement.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Cloisons", "produits": "Cloisons techniques et séparatives.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Protection incendie", "produits": "Systèmes de compartimentage et portes coupe-feu.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Étanchéité", "produits": "Membranes et systèmes adaptés aux zones humides.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Revêtements", "produits": "Sols sportifs et revêtements techniques selon les usages.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Traitement des surfaces", "produits": "Produits de protection des sols et des murs.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" }
+    ],
+    "clients_cibles": "Complexes sportifs, salles de sport, piscines, promoteurs et collectivités."
+  },
+  {
+    "secteur": "Restaurants & cafés",
+    "slug": "restaurants-cafes",
+    "resume": "Des finitions soignées et des solutions adaptées aux espaces de restauration et aux zones humides.",
+    "image": "../storage/projects/October2021/62DEJqkpVwryCzrArPdf-cropped.jpg",
+    "image_alt": "Espace d’accueil d’un établissement de restauration",
+    "solutions": [
+      { "solution": "Faux plafonds décoratifs", "produits": "Plafonds continus et modulaires.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Cloisons", "produits": "Cloisons en plaques de plâtre et solutions adaptées aux locaux humides.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Isolation acoustique", "produits": "Laine minérale et panneaux acoustiques.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Protection incendie", "produits": "Portes et cloisons coupe-feu selon les prescriptions.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Revêtements", "produits": "Sols souples et revêtements muraux.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Étanchéité", "produits": "Systèmes adaptés aux cuisines et locaux humides.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Traitement des surfaces", "produits": "Produits de protection des sols et des murs.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" }
+    ],
+    "clients_cibles": "Restaurateurs, franchises, architectes d’intérieur et aménageurs commerciaux."
+  },
+  {
+    "secteur": "Infrastructures & bâtiments publics",
+    "slug": "infrastructures-batiments-publics",
+    "resume": "Des solutions pour les équipements publics, les espaces collectifs et les grands projets.",
+    "image": "../storage/projects/October2021/fk0FD8AglC2uM4TP6YQw-cropped.jpg",
+    "image_alt": "Bâtiment public contemporain",
+    "solutions": [
+      { "solution": "Cloisonnement technique", "produits": "Cloisons en plaques de plâtre et cloisons renforcées.", "lien": "../solutions/2-cloisons-et-contre-cloisons.html", "image": "../assets_frontend/imgs/cloison-plaque-platre.jpeg", "image_alt": "Cloison en plaques de platre avec ossature metallique" },
+      { "solution": "Faux plafonds", "produits": "Plafonds métalliques, modulaires et techniques.", "lien": "../solutions/1-faux-plafonds.html", "image": "../storage/slides/October2021/9RwzFm6lSoE2SyPld8xl.webp", "image_alt": "Plafond modulaire installe dans un espace de bureaux" },
+      { "solution": "Isolation acoustique", "produits": "Laine minérale et systèmes acoustiques.", "lien": "../solutions/47-bruit-d-impact.html", "image": "../storage/products/September2021/7bpUr9yrmAEgrqMGvEA6.png", "image_alt": "Sous-couche acoustique en rouleau" },
+      { "solution": "Faux planchers", "produits": "Planchers techniques pour le passage des réseaux.", "lien": "../solutions/5-faux-planchers.html", "image": "../storage/products/July2021/l3LYZwL47UhXTzycsru3.jpg", "image_alt": "Plancher technique sureleve avec panneaux modulaires" },
+      { "solution": "Protection incendie", "produits": "Portes, cloisons et protections coupe-feu.", "lien": "../solutions/protection-incendie.html", "image": "../assets_frontend/imgs/porte-coupe-feu.jpeg", "image_alt": "Porte coupe-feu installee dans un batiment" },
+      { "solution": "Étanchéité", "produits": "Membranes bitumineuses et systèmes liquides.", "lien": "../solutions/42-etancheite.html", "image": "../storage/products/July2021/zgYI0xQFdZTXJYPem1YD.jpg", "image_alt": "Membrane bitumineuse posee a chaud" },
+      { "solution": "Revêtements", "produits": "Revêtements de sols techniques.", "lien": "../solutions/6-revetements-de-sols-souples.html", "image": "../storage/products/December2024/7j5d6WAHx3ppEZHeocvS.jpg", "image_alt": "Revetement de sol a lames effet bois" },
+      { "solution": "Traitement des surfaces", "produits": "Protection des sols et des murs.", "lien": "../solutions/61-traitement-de-murs-et-sols.html", "image": "../storage/products/July2021/NW8EBi423W6U8izeigep.jpeg", "image_alt": "Produit primaire pour preparation des surfaces" }
+    ],
+    "clients_cibles": "Administrations, aéroports, gares, centres de conférences, collectivités et entreprises générales."
+  }
+]
