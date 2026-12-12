@@ -44,7 +44,8 @@
         '6-revetements-de-sols-souples.html': [
             ['46-moquette.html', 'Moquette', 'Des moquettes confortables et résistantes pour aménager vos espaces professionnels.'],
             ['60-pvc-et-vinyle.html', 'PVC et vinyle', 'Des revêtements en PVC et vinyle faciles à entretenir, disponibles en finitions variées.'],
-            ['48-autonivelant.html', 'Autonivelant', 'Des produits autonivelants pour préparer des supports réguliers avant la pose du revêtement.']
+            ['48-autonivelant.html', 'Autonivelant', 'Des produits autonivelants pour préparer des supports réguliers avant la pose du revêtement.'],
+            ['82-parquet.html', 'PARQUET', 'Une solution élégante et confortable, disponible dans différents décors, textures et finitions.']
         ],
         '61-traitement-de-murs-et-sols.html': [
             ['63-primaire-d-adherence.html', 'Primaire d’adhérence', 'Des primaires qui préparent les supports et renforcent l’adhérence des finitions.'],
@@ -87,7 +88,8 @@
             paragraphs: [
                 'Chez LVC DISTRIBUTION, nous proposons des solutions de faux planchers techniques conçues pour répondre aux exigences des bâtiments professionnels, tertiaires et industriels.'
             ],
-            image: 'https://i.pinimg.com/1200x/d6/56/c5/d656c52cd3a74651bf80467a74c39d3b.jpg',
+            image: '../assets_frontend/imgs/faux-planchers-cover.jpeg',
+            heroImage: '../assets_frontend/imgs/faux-planchers-cover.jpeg',
             imageAlt: 'Faux plancher technique pour un bâtiment professionnel'
         },
         '6-revetements-de-sols-souples.html': {
@@ -97,20 +99,31 @@
             image: 'https://i.pinimg.com/1200x/18/94/16/189416adeaad07598b02a2f6579992a3.jpg',
             imageAlt: 'Revêtement de sol souple dans un espace intérieur'
         },
+        '82-parquet.html': {
+            paragraphs: [
+                'Le parquet est une solution de revêtement de sol qui associe élégance, confort et esthétique. Disponible dans différents décors, textures et finitions, il permet de créer des espaces chaleureux et contemporains, adaptés aussi bien aux environnements résidentiels qu’aux espaces professionnels.',
+                'LVC Distribution propose différentes solutions de parquet afin de répondre aux exigences esthétiques et techniques des projets d’aménagement intérieur.'
+            ],
+            image: '../assets_frontend/imgs/parquet-cover.jpeg',
+            heroImage: '../assets_frontend/imgs/parquet-cover.jpeg',
+            imageAlt: 'Parquet dans un espace intérieur contemporain'
+        },
         '61-traitement-de-murs-et-sols.html': {
             paragraphs: [
                 'Chez LVC DISTRIBUTION, nous proposons une gamme de produits et de solutions destinés à la préparation, au traitement et à la protection des surfaces intérieures et extérieures.',
                 'Les murs, sols, façades et ouvrages en béton sont quotidiennement exposés à différentes contraintes : humidité, infiltrations, fissuration, usure, agressions chimiques et dégradations liées aux conditions environnementales.',
                 'Pour répondre à ces exigences, nous mettons à disposition des professionnels du bâtiment des solutions adaptées permettant de préserver les supports, d’améliorer leur résistance et de prolonger leur durée de vie.'
             ],
-            image: 'https://i.pinimg.com/736x/a1/ba/1a/a1ba1ab417161e1e741a9c2a891a5bd3.jpg',
+            image: '../assets_frontend/imgs/protection-traitement-surfaces-cover.jpeg',
+            heroImage: '../assets_frontend/imgs/protection-traitement-surfaces-cover.jpeg',
             imageAlt: 'Protection et traitement des surfaces du bâtiment'
         },
         '8-projection-de-mortiers.html': {
             paragraphs: [
                 'Chez LVC DISTRIBUTION, nous proposons une gamme de machines de projection d’enduits, d’équipements et de pièces de rechange destinés aux professionnels du bâtiment et aux entreprises spécialisées dans les travaux de finition.'
             ],
-            image: 'https://i.pinimg.com/736x/a6/78/48/a67848420813c836ee53d0a35982254e.jpg',
+            image: '../assets_frontend/imgs/projection-mortiers-cover.jpeg',
+            heroImage: '../assets_frontend/imgs/projection-mortiers-cover.jpeg',
             imageAlt: 'Machine et équipements de projection de mortiers'
         }
     };
@@ -150,7 +163,9 @@
 
     const heroImage = document.createElement('img');
     heroImage.className = 'solution-detail-hero__image';
-    heroImage.src = heroSlideImage.getAttribute('src');
+    heroImage.src = rootSolutionIntros[currentPage] && rootSolutionIntros[currentPage].heroImage
+        ? rootSolutionIntros[currentPage].heroImage
+        : heroSlideImage.getAttribute('src');
     heroImage.alt = '';
     heroImage.fetchPriority = 'high';
 
@@ -210,6 +225,97 @@
         hero.after(solutionIntro);
     }
 
+    if (currentPage === '82-parquet.html') {
+        document.body.classList.add('parquet-detail-page');
+        const details = document.createElement('section');
+        details.className = 'parquet-details';
+        details.id = 'parquet-details';
+
+        const products = document.createElement('div');
+        products.className = 'parquet-products';
+        const productsTitle = document.createElement('h2');
+        productsTitle.textContent = 'Nos solutions de parquet';
+        const productGrid = document.createElement('div');
+        productGrid.className = 'parquet-products__grid';
+
+        const parquetSolutions = [
+            ['Parquet stratifié', 'Une solution pratique et esthétique, proposée dans une large gamme de décors et d’aspects bois. Il convient notamment aux espaces résidentiels et à certains locaux professionnels, selon sa classe d’usage.', '../assets_frontend/imgs/parquet-stratifié.jpeg', 'Parquet stratifié dans un intérieur moderne'],
+            ['Parquet vinyle (SPC / LVT)', 'Un revêtement polyvalent, disponible en lames ou en dalles. Selon le produit, il offre une bonne résistance à l’humidité, un entretien facile et des performances adaptées aux espaces à passage fréquent.', '../assets_frontend/imgs/parquet-vinyle-spc-lvt.jpeg', 'Parquet vinyle SPC ou LVT'],
+            ['Parquet contrecollé', 'Un revêtement composé d’une couche supérieure en bois véritable. Il apporte un rendu naturel et authentique et s’intègre dans des projets recherchant une finition bois de qualité.', '../assets_frontend/imgs/parquet-contrecollé.jpeg', 'Parquet contrecollé en bois véritable']
+        ];
+
+        parquetSolutions.forEach(function (solution) {
+            const card = document.createElement('article');
+            card.className = 'parquet-product';
+            const image = document.createElement('img');
+            image.src = solution[2];
+            image.alt = solution[3];
+            image.loading = 'lazy';
+            const copy = document.createElement('div');
+            const title = document.createElement('h3');
+            title.textContent = solution[0];
+            const text = document.createElement('p');
+            text.textContent = solution[1];
+            copy.append(title, text);
+            card.append(image, copy);
+            productGrid.append(card);
+        });
+
+        products.append(productsTitle, productGrid);
+
+        const info = document.createElement('div');
+        info.className = 'parquet-info';
+        const applications = document.createElement('section');
+        const applicationsTitle = document.createElement('h2');
+        applicationsTitle.textContent = 'Domaines d’application';
+        const applicationsList = document.createElement('ul');
+        ['Habitations et appartements', 'Bureaux et espaces administratifs', 'Hôtels et établissements touristiques', 'Commerces et espaces commerciaux', 'Salles de réunion et espaces professionnels'].forEach(function (item) {
+            const li = document.createElement('li');
+            li.textContent = item;
+            applicationsList.append(li);
+        });
+        applications.append(applicationsTitle, applicationsList);
+
+        const advantages = document.createElement('section');
+        const advantagesTitle = document.createElement('h2');
+        advantagesTitle.textContent = 'Les avantages';
+        const advantagesList = document.createElement('ul');
+        ['Esthétique naturelle et élégante', 'Large choix de couleurs, de motifs et de finitions', 'Confort d’utilisation au quotidien', 'Entretien simple, selon les recommandations du fabricant', 'Différentes solutions adaptées aux contraintes de chaque projet'].forEach(function (item) {
+            const li = document.createElement('li');
+            li.textContent = item;
+            advantagesList.append(li);
+        });
+        advantages.append(advantagesTitle, advantagesList);
+        info.append(applications, advantages);
+
+        const cta = document.createElement('section');
+        cta.className = 'parquet-cta';
+        cta.setAttribute('aria-labelledby', 'parquet-cta-title');
+        const ctaCopy = document.createElement('div');
+        const ctaEyebrow = document.createElement('p');
+        ctaEyebrow.className = 'parquet-card__eyebrow';
+        ctaEyebrow.textContent = 'Choix sur mesure';
+        const ctaTitle = document.createElement('h2');
+        ctaTitle.id = 'parquet-cta-title';
+        ctaTitle.textContent = 'Choisir le parquet adapté à votre projet';
+        const ctaText = document.createElement('p');
+        ctaText.textContent = 'Le choix du revêtement dépend notamment de la destination du local, de l’intensité du trafic, de l’exposition à l’humidité, du support existant et du rendu esthétique recherché. Les caractéristiques techniques doivent être vérifiées sur la fiche technique du produit sélectionné.';
+        ctaCopy.append(ctaEyebrow, ctaTitle, ctaText);
+        const ctaLink = document.createElement('a');
+        ctaLink.className = 'parquet-cta__button';
+        ctaLink.href = '../contact.html';
+        ctaLink.append(document.createTextNode('Parler à un conseiller '));
+        const ctaArrow = document.createElement('span');
+        ctaArrow.setAttribute('aria-hidden', 'true');
+        ctaArrow.textContent = '→';
+        ctaLink.append(ctaArrow);
+        cta.append(ctaCopy, ctaLink);
+
+        details.append(products, info, cta);
+        const detailsAnchor = solutionIntro || hero;
+        detailsAnchor.after(details);
+    }
+
     document.querySelectorAll('ul.products > li.product').forEach(function (productCard) {
         const details = productCard.querySelector('.product-card__details');
         const copyContainer = productCard.querySelector('.product-wrap .wrap-right');
@@ -265,24 +371,25 @@
         '45-isolations.html': 'https://i.pinimg.com/736x/91/bf/d5/91bfd569ed6149329457ebff490ce878.jpg',
         '15-carreaux-de-platre.html': 'https://i.pinimg.com/1200x/9d/69/37/9d693788139a889e71310512f9b9fa48.jpg',
         '71-structure-lsf-light-steel-framing.html': 'https://i.pinimg.com/1200x/23/44/63/234463ec8fe29cd9ba5a96021ddc83c1.jpg',
-        '19-dalles-planchers-techniques.html': 'https://i.pinimg.com/1200x/4b/e1/87/4be1872821eabae8871568ec5f576ae7.jpg',
-        '56-structure-planchers-techniques.html': 'https://i.pinimg.com/1200x/ea/d1/7f/ead17fd9d22e658e604879a1c44f87fd.jpg',
-        '57-colles-planchers-techniques.html': 'https://i.pinimg.com/1200x/5f/9a/83/5f9a83bf79dc7947276c0c808b1b0340.jpg',
+        '19-dalles-planchers-techniques.html': '../assets_frontend/imgs/dalles-planchers-techniques.jpeg',
+        '56-structure-planchers-techniques.html': '../assets_frontend/imgs/structures-planchers-techniques.jpeg',
+        '57-colles-planchers-techniques.html': '../assets_frontend/imgs/colles-planchers-techniques.jpeg',
         '46-moquette.html': 'https://i.pinimg.com/736x/4e/d5/c0/4ed5c0850c5dd750e657810a4e1bebc2.jpg',
-        '60-pvc-et-vinyle.html': 'https://i.pinimg.com/1200x/f3/8d/73/f38d73da11c11499b476e4b7979e7156.jpg',
+        '60-pvc-et-vinyle.html': '../assets_frontend/imgs/solution-pvc-vinyle.jpeg',
+        '82-parquet.html': '../assets_frontend/imgs/parquet-cover.jpeg',
         '47-bruit-d-impact.html': 'https://i.pinimg.com/1200x/47/20/d3/4720d3edf4df374c725892ed31ab388f.jpg',
         '48-autonivelant.html': 'https://i.pinimg.com/1200x/41/52/b9/4152b9bd0ecce625b9817c7e30073ec3.jpg',
-        '63-primaire-d-adherence.html': 'https://i.pinimg.com/1200x/4b/e1/87/4be1872821eabae8871568ec5f576ae7.jpg',
+        '63-primaire-d-adherence.html': '../assets_frontend/imgs/primaire-adherence.jpeg',
         '64-anti-humidite.html': 'https://i.pinimg.com/736x/6f/16/51/6f16511376bccc7e7892bf19a2e96012.jpg',
         '65-rebouchage-et-lissage.html': 'https://i.pinimg.com/1200x/10/f3/48/10f348badac29bf0808c521171a31c16.jpg',
         '80-panneau-en-bois.html': 'https://i.pinimg.com/736x/88/e4/22/88e422cb77726efd1513acb8b4cead79.jpg',
         '81-panneau-en-fibres-de-polyester-recyclees.html': 'https://i.pinimg.com/1200x/f3/8d/73/f38d73da11c11499b476e4b7979e7156.jpg',
         '79-plaque-perforee-acoustique.html': 'https://i.pinimg.com/736x/09/e7/65/09e7653d2fb8c57588549960b5e2d09e.jpg',
-        '24-machines-de-projection.html': 'https://i.pinimg.com/1200x/17/94/fb/1794fbb1f33351a713b4f0528537ac9f.jpg',
-        '25-pieces-de-rechange.html': 'https://i.pinimg.com/1200x/dc/11/54/dc1154b36f56a484d182bf00912ef2b7.jpg',
-        '26-outillages.html': 'https://i.pinimg.com/1200x/12/18/9e/12189e14312f38e8f28cd7a9350d5f72.jpg',
-        '27-baguettes.html': 'https://i.pinimg.com/1200x/8d/21/76/8d2176c3706296df5bd65f075667eb13.jpg',
-        '28-mailles.html': 'https://i.pinimg.com/736x/71/29/7a/71297a4658d2d1981b9126d849705a40.jpg'
+        '24-machines-de-projection.html': '../assets_frontend/imgs/machines-projection-mortiers.jpeg',
+        '25-pieces-de-rechange.html': '../assets_frontend/imgs/pieces-rechange-projection.jpeg',
+        '26-outillages.html': '../assets_frontend/imgs/outillages-projection.jpeg',
+        '27-baguettes.html': '../assets_frontend/imgs/baguettes-projection.jpeg',
+        '28-mailles.html': '../assets_frontend/imgs/mailles-projection.jpeg'
     };
 
     const catalogue = document.createElement('section');
