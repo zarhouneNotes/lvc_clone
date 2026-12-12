@@ -44,7 +44,6 @@
         '6-revetements-de-sols-souples.html': [
             ['46-moquette.html', 'Moquette', 'Des moquettes confortables et résistantes pour aménager vos espaces professionnels.'],
             ['60-pvc-et-vinyle.html', 'PVC et vinyle', 'Des revêtements en PVC et vinyle faciles à entretenir, disponibles en finitions variées.'],
-            ['48-autonivelant.html', 'Autonivelant', 'Des produits autonivelants pour préparer des supports réguliers avant la pose du revêtement.'],
             ['82-parquet.html', 'PARQUET', 'Une solution élégante et confortable, disponible dans différents décors, textures et finitions.']
         ],
         '61-traitement-de-murs-et-sols.html': [
