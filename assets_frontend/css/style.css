@@ -1812,6 +1812,16 @@ main.catalogue-page {
     background: var(--grey-bg);
 }
 
+#categories-filter .vertical-item .catalogue-cover-image {
+    aspect-ratio: auto !important;
+    background: #fff;
+    object-fit: contain;
+}
+
+#categories-filter .vertical-item:hover .catalogue-cover-image {
+    transform: none;
+}
+
 #categories-filter .vertical-item .media-links {
     display: none !important;
 }
