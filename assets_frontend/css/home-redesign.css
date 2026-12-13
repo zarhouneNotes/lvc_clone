@@ -263,7 +263,8 @@
 }
 
 .home-category span,
-.home-sector span {
+.home-sector span,
+.home-sector strong {
     display: flex;
     min-height: 35px;
     align-items: center;
@@ -275,7 +276,8 @@
 }
 
 .home-category span::after,
-.home-sector span::after {
+.home-sector span::after,
+.home-sector strong::after {
     width: 6px;
     height: 6px;
     flex: 0 0 auto;
@@ -445,6 +447,24 @@
     color: var(--home-red);
 }
 
+.home-partner-logos {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e4e7e5;
+}
+
+.home-partner-logos img {
+    display: block;
+    width: min(100%, 160px);
+    height: 72px;
+    justify-self: center;
+    object-fit: contain;
+}
+
 .home-contact {
     position: relative;
     display: flex;
@@ -585,12 +605,14 @@
         gap: 8px;
     }
 
-    .home-category img {
+    .home-category img,
+    .home-sector img {
         aspect-ratio: 1.4 / 1;
     }
 
     .home-category span,
-    .home-sector span {
+    .home-sector span,
+    .home-sector strong {
         min-height: 38px;
         font-size: 9px;
     }
@@ -652,6 +674,11 @@
     .home-brand-list {
         justify-content: flex-start;
         gap: 14px 20px;
+    }
+
+    .home-partner-logos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 20px;
     }
 
     .home-contact__inner {
