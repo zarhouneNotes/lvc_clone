@@ -392,6 +392,20 @@
     margin: 0;
 }
 
+.sector-site-footer__logo {
+    display: inline-block;
+    padding: 7px 12px;
+    background: transparent;
+}
+
+.sector-site-footer__logo img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
 .sector-site-footer a {
     color: #fff;
     text-decoration: none;

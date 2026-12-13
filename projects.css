@@ -78,8 +78,7 @@
 }
 
 .projects-page__hero h1,
-.projects-page__heading h2,
-.projects-page__card h3 {
+.projects-page__heading h2 {
     margin: 0;
     font-family: 'Oswald', Impact, sans-serif;
     font-weight: 700;
@@ -126,68 +125,115 @@
     text-wrap: balance;
 }
 
-.projects-page__grid {
+.projects-page__clients {
+    padding-block: 48px 52px;
+    background: #151a1b;
+    color: #f7f4ed;
+}
+
+.projects-page__clients-heading {
+    margin-bottom: 24px;
+}
+
+.projects-page__clients-heading .projects-page__eyebrow {
+    color: #d3b77f;
+}
+
+.projects-page__clients-heading .projects-page__eyebrow::before {
+    background: #d3b77f;
+}
+
+.projects-page__clients-heading h2 {
+    margin: 0;
+    color: #f7f4ed;
+    font: 400 clamp(26px, 3.2vw, 38px)/1.2 Georgia, 'Times New Roman', serif;
+    letter-spacing: .015em;
+}
+
+.projects-page__clients-heading h2 span {
+    color: #d3b77f;
+}
+
+.projects-page__clients-list {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.projects-page__card {
+.projects-page__clients-list li {
     min-width: 0;
-    overflow: hidden;
-    border: 1px solid var(--projects-line);
-    border-radius: 3px;
-    background: #fff;
-    box-shadow: 0 1px 2px rgba(20,24,28,.05), 0 4px 12px -4px rgba(20,24,28,.08);
-    animation: projects-page-rise 600ms cubic-bezier(.2,.7,.2,1) both;
-    transition: box-shadow 240ms cubic-bezier(.2,.7,.2,1), transform 240ms cubic-bezier(.2,.7,.2,1);
+    padding: 17px 0 19px;
+    border-top: 1px solid rgba(211, 183, 127, .35);
+    color: rgba(247, 244, 237, .92);
+    font: 400 15px/1.5 Georgia, 'Times New Roman', serif;
+    letter-spacing: .015em;
 }
 
-.projects-page__card:hover {
-    box-shadow: 0 2px 4px rgba(20,24,28,.06), 0 18px 40px -16px rgba(20,24,28,.28);
-    transform: translateY(-4px);
+.projects-page__clients-list li::before {
+    display: block;
+    width: 22px;
+    height: 1px;
+    margin-bottom: 11px;
+    background: #d3b77f;
+    content: '';
 }
 
-.projects-page__card img {
+.projects-page__gallery {
+    columns: 2;
+    column-gap: 16px;
+}
+
+.projects-page__gallery figure {
+    display: inline-block;
     width: 100%;
-    aspect-ratio: 1.45 / 1;
-    object-fit: cover;
+    margin: 0 0 16px;
+    overflow: hidden;
+    break-inside: avoid;
+    border-radius: 18px;
+    background: #f1f0ed;
+    box-shadow: 0 6px 22px rgba(20, 24, 28, .09);
+}
+
+.projects-page__gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
     transition: transform 450ms cubic-bezier(.2,.7,.2,1);
 }
 
-.projects-page__card:hover img {
+.projects-page__gallery figure:hover img {
     transform: scale(1.025);
 }
 
-.projects-page__card-content {
-    padding: 18px 19px 20px;
-    border-top: 2px solid transparent;
-    transition: border-color 240ms cubic-bezier(.2,.7,.2,1);
+@media (min-width: 700px) {
+    .projects-page__gallery {
+        columns: 3;
+        column-gap: 20px;
+    }
+
+    .projects-page__gallery figure {
+        margin-bottom: 20px;
+    }
 }
 
-.projects-page__card:hover .projects-page__card-content {
-    border-color: var(--projects-red);
+@media (min-width: 1000px) {
+    .projects-page__gallery {
+        columns: 4;
+    }
+
+    .projects-page__clients-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0 32px;
+    }
 }
 
-.projects-page__card-content > p {
-    margin: 0 0 5px;
-    color: var(--projects-red);
-    font: 700 10px/1.4 'Roboto', Arial, sans-serif;
-    letter-spacing: .07em;
-    text-transform: uppercase;
-}
-
-.projects-page__card h3 {
-    color: var(--projects-text);
-    font-size: 19px;
-    line-height: 1.25;
-}
-
-.projects-page__card-content > span {
-    display: block;
-    margin-top: 8px;
-    color: var(--projects-muted);
-    font: 400 12px/1.4 'Roboto', Arial, sans-serif;
+@media (max-width: 339px) {
+    .projects-page__gallery {
+        columns: 1;
+    }
 }
 
 /* Hide the legacy slider, filters, and map below the replacement page content. */
@@ -195,20 +241,6 @@
 .projects-page ~ #portfolio,
 .projects-page ~ .map {
     display: none !important;
-}
-
-@media (min-width: 600px) {
-    .projects-page__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 22px;
-    }
-}
-
-@media (min-width: 900px) {
-    .projects-page__grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 26px;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {

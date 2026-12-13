@@ -2,6 +2,10 @@
 //Wrapping all JavaScript code into a IIFE function for prevent global variables creation
 (function ($) {
 
+    var whatsappWidgetScript = document.createElement('script');
+    whatsappWidgetScript.src = new URL('whatsapp-widget.js', document.currentScript.src).href;
+    document.head.appendChild(whatsappWidgetScript);
+
     var $body = $('body');
     var $window = $(window);
     var siteRootUrl = new URL('../../', document.currentScript.src);

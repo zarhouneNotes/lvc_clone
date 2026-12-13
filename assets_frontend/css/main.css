@@ -42,9 +42,12 @@ body :not(i):not(svg):not([class^="fa"]):not([class*=" fa-"]):not([class^="ti-"]
 }
 
 .social-icons,
-.top-includes > li:has(.social-icons),
-#myWhatsApp {
+.top-includes > li:has(.social-icons) {
 	display: none !important;
+}
+
+.floating-wpp {
+	z-index: 2147483000 !important;
 }
 
 h1,
